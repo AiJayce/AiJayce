@@ -28,6 +28,7 @@ For the source code and details of my ongoing projects, please refer to the corr
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | <img width="150" height="180" src="https://github.com/user-attachments/assets/8f8f7bec-f9da-4145-b826-0690be782aa8" /> | <img width="150" height="180" src="https://github.com/user-attachments/assets/f466dc08-5005-44b7-9d47-e89986b6c665" /> | <img width="150" height="180" src="https://github.com/user-attachments/assets/2e4648b3-fee2-4f3d-81bd-34689628dab2" /> | <img width="150" height="180" src="https://github.com/user-attachments/assets/6d19e377-9107-459a-b947-810753f8c545" /> | <img width="150" height="180" src="https://github.com/user-attachments/assets/f65eb9e3-5c66-436c-b0b4-8e1d63c6e694" /> | <img width="150" height="180" src="https://github.com/user-attachments/assets/75f21293-22b5-4768-ab80-5bbdeac2070b" /> |
 
-| 왓슨 분자생물학 | CRISPR |
-|:---:|:---:|
-| <img width="150" height="180" src="https://github.com/user-attachments/assets/0c9f8931-1d74-41a1-a2bb-b36d052a7135" /> | <img width="150" height="180" src="https://github.com/user-attachments/assets/4cb97c58-c3ae-4328-b0d0-7b81ccf4b2e1" /> |
+| 왓슨 분자생물학 | CRISPR | 마스터링 트랜스포머 |
+|:---:|:---:|:---:|
+| <img width="150" height="180" src="https://github.com/user-attachments/assets/0c9f8931-1d74-41a1-a2bb-b36d052a7135" /> | <img width="150" height="180" src="https://github.com/user-attachments/assets/4cb97c58-c3ae-4328-b0d0-7b81ccf4b2e1" /> |<img width="150" height="180" alt="image" src="https://github.com/user-attachments/assets/4ae3c0b2-9998-400d-8fdf-d0e334c40487" />
+
